@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/caches/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+*.iml
+
+# Native build
+.cxx/
+.externalNativeBuild/
+
+# Generated files
+captures/
+
+# Signing credentials
+*.jks
+*.keystore
